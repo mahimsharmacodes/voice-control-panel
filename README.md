@@ -9,6 +9,9 @@ A personal Android voice control panel. Tap the mic, say a command ("call mom",
 - Listens only when you tap the mic. No wake word, nothing runs in the background.
 - Sideloaded APK, not on the Play Store.
 
+**Using the app? Read the [user guide (USAGE.md)](USAGE.md):** install, one-time setup, every command
+in English and Hinglish, custom shortcuts, YouTube key, and tips for low-end phones.
+
 ## Install
 
 1. Open the repo's **Actions** tab, pick the latest green **Build APK** run, and download
