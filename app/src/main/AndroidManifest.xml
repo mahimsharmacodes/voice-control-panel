@@ -106,5 +106,11 @@
 
         <!-- Feature components (receivers, services) go below, one block per feature. -->
 
+        <!-- phone controls: loads saved voice shortcuts at startup so they match without I/O -->
+        <provider
+            android:name=".features.phonecontrol.ShortcutsInitProvider"
+            android:authorities="${applicationId}.phonecontrol.init"
+            android:exported="false" />
+
     </application>
 </manifest>
