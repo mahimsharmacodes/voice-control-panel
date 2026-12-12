@@ -69,6 +69,9 @@ class CrossFeatureRoutingTest {
             "next song" to "media.control",
             "hang up" to "calls.end",
             "what time is it" to "builtin.time",
+            "set language to hindi" to "builtin.language",
+            "hindi mein bolo" to "builtin.language",
+            "offline recognition on" to "builtin.offline",
         )
         val wrong = cases.mapNotNull { (phrase, id) ->
             val w = winner(phrase)?.id
