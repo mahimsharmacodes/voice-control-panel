@@ -12,6 +12,12 @@ import app.voicepanel.core.Feature
 object MediaFeature : Feature {
     override val name = "YouTube & media"
     override fun handlers(): List<CommandHandler> = listOf(
-        // TODO: add handlers, e.g. DialHandler,
+        PlayOnYouTubeHandler,
+        SearchYouTubeHandler,
+        PlayNthResultHandler,
+        MediaControlHandler,
+        VolumeHandler,
+        YouTubeKeyHandler,
+        PlayAnythingHandler,
     )
 }

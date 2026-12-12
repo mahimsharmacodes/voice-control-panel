@@ -32,6 +32,10 @@ Used by the media feature to open a video directly. Add a repository secret name
 `YOUTUBE_API_KEY=...` in `local.properties`. Read it in code as `BuildConfig.YOUTUBE_API_KEY`
 (empty string when not set, so handle that).
 
+Or set it on the phone: type `set youtube key <your key>` in Voice Panel's text box (saved on the
+device, overrides the build key; `remove youtube key` deletes it). Without a key, "play X on
+YouTube" opens the results page and taps the first video by its label.
+
 ## How it works
 
 ```
