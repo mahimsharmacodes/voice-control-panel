@@ -12,6 +12,6 @@ import app.voicepanel.core.Feature
 object WhatsAppFeature : Feature {
     override val name = "WhatsApp"
     override fun handlers(): List<CommandHandler> = listOf(
-        // TODO: add handlers, e.g. DialHandler,
+        SendWhatsAppHandler,
     )
 }
