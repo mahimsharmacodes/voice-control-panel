@@ -9,6 +9,9 @@ A personal Android voice control panel. Tap the mic, say a command ("call mom",
 - Listens only when you tap the mic. No wake word, nothing runs in the background.
 - Sideloaded APK, not on the Play Store.
 
+**Using the app? Read the [user guide (USAGE.md)](USAGE.md):** install, one-time setup, every command
+in English and Hinglish, custom shortcuts, YouTube key, and tips for low-end phones.
+
 ## Install
 
 1. Open the repo's **Actions** tab, pick the latest green **Build APK** run, and download
@@ -31,6 +34,10 @@ Used by the media feature to open a video directly. Add a repository secret name
 `YOUTUBE_API_KEY` (Settings > Secrets and variables > Actions), or for local builds put
 `YOUTUBE_API_KEY=...` in `local.properties`. Read it in code as `BuildConfig.YOUTUBE_API_KEY`
 (empty string when not set, so handle that).
+
+Or set it on the phone: type `set youtube key <your key>` in Voice Panel's text box (saved on the
+device, overrides the build key; `remove youtube key` deletes it). Without a key, "play X on
+YouTube" opens the results page and taps the first video by its label.
 
 ## How it works
 
