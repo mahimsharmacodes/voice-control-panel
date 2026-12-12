@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Voice Panel</string>
+    <string name="setup_title">Setup</string>
+    <string name="tap_to_speak">Tap the mic and speak</string>
+    <string name="tap_to_answer">Tap the mic to answer.</string>
+    <string name="starting">Starting…</string>
+    <string name="listening">Listening…</string>
+    <string name="working">Working…</string>
+    <string name="waiting_answer">Waiting for your answer…</string>
+    <string name="need_mic">Microphone permission is needed to listen.</string>
+    <string name="type_hint">Or type a command</string>
+    <string name="send">Go</string>
+    <string name="mic">Microphone</string>
+    <string name="a11y_off_banner">Screen control is off. Tap here to finish setup.</string>
+    <string name="a11y_description">Lets Voice Panel tap buttons and type in other apps when you give a voice command. It only acts when you tap the mic and speak. Nothing is recorded or sent anywhere.</string>
+    <string name="open">Open</string>
+
+    <string name="onboarding_intro">Grant these once and you are done. Items marked * are required. You can come back here any time from Setup.</string>
+    <string name="grant_all">Grant all permissions</string>
+    <string name="done">Done</string>
+
+    <string name="perm_mic">Microphone (listen to your command)</string>
+    <string name="perm_contacts">Contacts (find who to call or message)</string>
+    <string name="perm_call">Phone calls (place calls)</string>
+    <string name="perm_phone_state">Phone state (know when a call is active)</string>
+    <string name="perm_answer">Answer and end calls</string>
+    <string name="perm_call_log">Call log (redial, missed calls)</string>
+    <string name="perm_sms_send">Send SMS</string>
+    <string name="perm_sms_read">Read SMS</string>
+    <string name="perm_notifications">Show notifications (reminders)</string>
+    <string name="perm_bluetooth">Bluetooth</string>
+
+    <string name="step_restricted_title">Allow restricted settings (Android 13+)</string>
+    <string name="step_restricted_desc">Sideloaded apps are blocked from Accessibility and Notification access until you allow it. Tap Open, then the ⋮ menu at the top right, then \"Allow restricted settings\". If the menu has no such item, skip this.</string>
+    <string name="step_a11y_title">Screen control (Accessibility)</string>
+    <string name="step_a11y_desc">Needed to tap buttons in other apps, e.g. WhatsApp send. Open, find Voice Panel under Installed apps / Downloaded apps, and switch it on.</string>
+    <string name="step_notif_title">Notification access</string>
+    <string name="step_notif_desc">Needed to read notifications aloud and reply to them.</string>
+    <string name="step_write_title">Modify system settings</string>
+    <string name="step_write_desc">Needed for brightness and screen timeout.</string>
+    <string name="step_dnd_title">Do Not Disturb access</string>
+    <string name="step_dnd_desc">Needed to turn silent / DND on and off.</string>
+    <string name="step_alarm_title">Alarms and reminders</string>
+    <string name="step_alarm_desc">Needed for exact-time reminders.</string>
+</resources>

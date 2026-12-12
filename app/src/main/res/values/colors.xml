@@ -1,0 +1,7 @@
+<resources>
+    <color name="accent">#1E6FD9</color>
+    <color name="listening">#D93A1E</color>
+    <color name="icon_bg">#1E6FD9</color>
+    <color name="banner_bg">#FFF3CD</color>
+    <color name="banner_fg">#5C4400</color>
+</resources>
