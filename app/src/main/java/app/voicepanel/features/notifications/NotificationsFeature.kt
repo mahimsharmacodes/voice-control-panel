@@ -4,14 +4,19 @@ import app.voicepanel.core.CommandHandler
 import app.voicepanel.core.Feature
 
 /**
- * Notifications: read new notifications aloud, reply to messaging notifications (RemoteInput), dismiss. Uses PanelNotificationListener.
+ * Notifications: read notifications aloud, reply to messaging notifications through their
+ * inline reply (RemoteInput) action, and clear them. Reads PanelNotificationListener's live
+ * list only while a command runs; nothing in the background.
  *
- * Owned by the "Notifications" work. Put every handler and helper for this feature in this
- * folder (features/notifications/) and list the handlers below. See README "Adding a handler".
+ * - [Notes]: pure logic (titles, summary, name/message split), unit-tested.
+ * - [NotificationSource]: Android side (listener access, sending replies, dismissing).
+ * - NotificationHandlers.kt: the voice commands.
  */
 object NotificationsFeature : Feature {
     override val name = "Notifications"
     override fun handlers(): List<CommandHandler> = listOf(
-        // TODO: add handlers, e.g. DialHandler,
+        ReadNotificationsHandler,
+        ReplyHandler,
+        ClearNotificationsHandler,
     )
 }
